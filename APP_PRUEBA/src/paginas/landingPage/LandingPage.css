@@ -1,0 +1,473 @@
+:root {
+  --primary-color: #800000;
+  --secondary-color: #2b0024;
+  --accent-color: #e8a100;
+  --light-color: #f7f7f7;
+  --dark-color: #1a1a1a;
+  --text-on-dark: #f0f0f0;
+}
+
+.landing-page-wrapper {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--dark-color);
+  background-color: var(--light-color);
+}
+
+.landing-page-wrapper .navbar {
+  background-color: var(--primary-color) !important;
+  padding: 1rem 0;
+  transition: all 0.3s ease-in-out;
+  z-index: 1030;
+}
+
+.landing-page-wrapper .navbar.sticky-top {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2) !important;
+}
+
+.landing-page-wrapper .navbar-brand {
+  font-weight: 700;
+  color: var(--accent-color) !important;
+  font-size: 1.8rem;
+  text-transform: uppercase;
+}
+
+.landing-page-wrapper .nav-link {
+  color: var(--text-on-dark) !important;
+  font-weight: 500;
+  margin: 0 10px;
+  transition: color 0.3s ease;
+}
+
+.landing-page-wrapper .nav-link:hover {
+  color: var(--accent-color) !important;
+}
+
+.landing-page-wrapper .hero-section {
+  background: #060606;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 150px 0;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+}
+
+.landing-page-wrapper .hero-title {
+  font-size: 3.8rem;
+  font-weight: 800;
+  margin-bottom: 25px;
+  color: var(--accent-color);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.landing-page-wrapper .hero-subtitle {
+  font-size: 1.7rem;
+  margin-bottom: 40px;
+  font-weight: 300;
+}
+
+.landing-page-wrapper .btn-primary {
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+  color: var(--dark-color);
+  font-weight: 600;
+  padding: 12px 30px;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+.landing-page-wrapper .btn-primary:hover {
+  background-color: #c98800;
+  border-color: #c98800;
+  color: white;
+}
+
+.landing-page-wrapper .btn-success {
+  background-color: #28a745;
+  border-color: #28a745;
+  color: white;
+  font-weight: 600;
+  padding: 12px 30px;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+.landing-page-wrapper .btn-success:hover {
+  background-color: #218838;
+  border-color: #1e7e34;
+}
+
+.landing-page-wrapper .section-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: var(--primary-color);
+  text-align: center;
+  position: relative;
+  padding-top: 20px;
+}
+
+.landing-page-wrapper .section-title::after {
+  content: '';
+  display: block;
+  width: 100px;
+  height: 5px;
+  background: var(--accent-color);
+  margin: 15px auto;
+  border-radius: 5px;
+}
+
+.landing-page-wrapper .service-card, .landing-page-wrapper .info-box, .landing-page-wrapper .product-card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease;
+  margin-bottom: 30px;
+  height: 100%;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.landing-page-wrapper .service-card .card-body, .landing-page-wrapper .info-box .card-body {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.landing-page-wrapper .service-card:hover, .landing-page-wrapper .product-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.landing-page-wrapper .service-icon, .landing-page-wrapper .info-icon {
+  font-size: 3.5rem;
+  color: var(--accent-color);
+  margin-bottom: 25px;
+}
+
+.landing-page-wrapper .service-card h3, .landing-page-wrapper .info-box h3 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+}
+
+.landing-page-wrapper .service-card p {
+  color: #666;
+  font-size: 1.05rem;
+  margin-bottom: 15px;
+}
+
+.landing-page-wrapper .info-box .info-details {
+    margin-top: 15px;
+}
+.landing-page-wrapper .info-box .info-details p {
+    margin-bottom: 5px;
+}
+
+
+.landing-page-wrapper .badge {
+  background-color: var(--accent-color) !important;
+  color: var(--dark-color) !important;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 0.9em;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.landing-page-wrapper .product-card {
+  text-align: center;
+  background-color: white;
+  margin: 0 10px;
+}
+
+.landing-page-wrapper .product-img {
+  height: 250px;
+  object-fit: cover;
+  width: 100%;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.landing-page-wrapper .product-card .card-body {
+  padding: 25px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.landing-page-wrapper .product-card .card-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.landing-page-wrapper .product-card .card-text {
+  font-size: 0.95rem;
+  color: #777;
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  margin-bottom: 0;
+  transition: max-height 0.5s ease-in-out, opacity 0.5s ease-in-out, margin-bottom 0.5s ease-in-out;
+}
+
+.landing-page-wrapper .product-card .card-text.expanded {
+  max-height: 200px;
+  opacity: 1;
+  margin-bottom: 15px;
+}
+
+.landing-page-wrapper .product-price {
+  font-weight: 800;
+  color: var(--accent-color);
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+}
+
+.landing-page-wrapper .product-price .old-price {
+  text-decoration: line-through;
+  color: #999;
+  font-size: 0.9em;
+  margin-right: 10px;
+}
+
+.landing-page-wrapper .promotion-badge {
+  background-color: #dc3545;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-size: 0.85em;
+  font-weight: bold;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+
+.landing-page-wrapper .info-box {
+  background-color: white;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.landing-page-wrapper .info-box h3 {
+  margin-bottom: 15px;
+  color: var(--primary-color);
+}
+.landing-page-wrapper .info-box p {
+  margin-bottom: 8px;
+}
+.landing-page-wrapper .info-box a {
+  text-decoration: none;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.landing-page-wrapper #contacto .card {
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.landing-page-wrapper #contacto iframe {
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.landing-page-wrapper footer {
+  background-color: var(--primary-color);
+  color: var(--text-on-dark);
+  padding: 60px 0 20px;
+}
+
+.landing-page-wrapper .footer-title {
+  color: var(--accent-color);
+  font-weight: 700;
+  margin-bottom: 25px;
+  font-size: 1.7rem;
+}
+
+.landing-page-wrapper .footer-links a, .landing-page-wrapper .footer-links p {
+  color: var(--text-on-dark);
+  text-decoration: none;
+  display: block;
+  margin-bottom: 10px;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.landing-page-wrapper .footer-links a:hover {
+  color: var(--accent-color);
+  padding-left: 8px;
+}
+
+.landing-page-wrapper .social-icons a {
+  color: var(--text-on-dark);
+  font-size: 1.8rem;
+  margin-right: 20px;
+  transition: all 0.3s ease;
+}
+
+.landing-page-wrapper .social-icons a:hover {
+  color: var(--accent-color);
+  transform: translateY(-8px);
+}
+
+.landing-page-wrapper .copyright {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding-top: 25px;
+  margin-top: 40px;
+  font-size: 0.95rem;
+}
+
+.landing-page-wrapper .slick-prev:before, .landing-page-wrapper .slick-next:before {
+  color: var(--accent-color) !important;
+  font-size: 40px !important;
+  opacity: 0.8;
+}
+
+.landing-page-wrapper .slick-dots li button:before {
+  color: var(--accent-color) !important;
+  font-size: 10px !important;
+  opacity: 0.7;
+}
+
+.landing-page-wrapper .slick-dots li.slick-active button:before {
+  opacity: 1;
+  color: var(--primary-color) !important;
+}
+
+.landing-page-wrapper .slick-list {
+  margin: 0 -10px;
+}
+
+.landing-page-wrapper .slick-track {
+  display: flex !important;
+  align-items: stretch;
+}
+
+.landing-page-wrapper .slick-slide {
+  display: flex !important;
+  height: auto;
+  justify-content: center;
+}
+
+.landing-page-wrapper .slick-slide > div {
+  display: flex !important;
+  height: 100%;
+  width: 100%;
+  justify-content: center;
+}
+
+.landing-page-wrapper .slick-prev {
+  left: -50px; /* Adjust this value as needed */
+}
+
+@media (max-width: 992px) {
+  .landing-page-wrapper .hero-title {
+      font-size: 3rem;
+  }
+  .landing-page-wrapper .hero-subtitle {
+      font-size: 1.4rem;
+  }
+  .landing-page-wrapper .section-title {
+      font-size: 2.3rem;
+  }
+  .landing-page-wrapper .service-icon, .landing-page-wrapper .info-icon {
+      font-size: 3rem;
+  }
+  .landing-page-wrapper .product-card .card-title {
+      font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .landing-page-wrapper .hero-section {
+      padding: 100px 0;
+  }
+  .landing-page-wrapper .hero-title {
+      font-size: 2.5rem;
+  }
+  .landing-page-wrapper .hero-subtitle {
+      font-size: 1.1rem;
+  }
+  .landing-page-wrapper .section-title {
+      font-size: 2rem;
+      margin-bottom: 30px;
+  }
+  .landing-page-wrapper .service-card, .landing-page-wrapper .info-box, .landing-page-wrapper .product-card {
+      margin-bottom: 20px;
+  }
+  .landing-page-wrapper .product-img {
+      height: 200px;
+  }
+  .landing-page-wrapper .btn-primary, .landing-page-wrapper .btn-success {
+      padding: 10px 20px;
+      font-size: 0.9rem;
+  }
+    .landing-page-wrapper .slick-prev, .landing-page-wrapper .slick-next {
+      display: none !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .landing-page-wrapper .hero-section {
+      padding: 80px 0;
+  }
+  .landing-page-wrapper .hero-title {
+      font-size: 2rem;
+  }
+  .landing-page-wrapper .hero-subtitle {
+      font-size: 1rem;
+  }
+  .landing-page-wrapper .section-title {
+      font-size: 1.8rem;
+  }
+  .landing-page-wrapper .product-img {
+      height: 180px;
+  }
+}
+
+/* LandingPage.css */
+
+.map-container {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  padding-top: 75%; /* Proporción 4:3 (height/width * 100) -> (450/600 * 100) */
+}
+
+.map-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Contiene el desbordamiento causado por el margen negativo de slick-list */
+#productos {
+  overflow-x: hidden;
+}
+
+/* También es buena práctica asegurar que el texto largo se divida */
+footer p {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}

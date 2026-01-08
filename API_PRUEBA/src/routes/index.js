@@ -1,0 +1,27 @@
+const { Router } = require('express');
+const Rutas = Router();
+Rutas.use('/archivos', require('./archivos/rutasArchivos'))
+Rutas.use('/clientes', require('./clientes/rutasClientes'));
+Rutas.use('/empleados', require('./empleados/rutasEmpleados'));
+Rutas.use('/usuarios', require('./usuarios/rutasUsuarios'));
+Rutas.use('/empleados', require('./empleados/rutasEmpleados'));
+Rutas.use('/meseros', require('./meseros/rutasMeseros'));
+Rutas.use('/cargos', require('./empleados/rutasEmpleadoCargos'));
+Rutas.use('/archivos', require('./archivos/rutasArchivos'));
+Rutas.use('/accesos', require('./usuarios/rutasUsuarioAcceso'));
+Rutas.use('/categorias', require('./productos/rutasCategoriaProductos'));
+Rutas.use('/productos', require('./productos/rutasProductos'));
+Rutas.use('/pedidos', require('./pedidos/rutasPedidos'));
+Rutas.use('/zonas', require('./zonas/rutasZonas'));
+Rutas.use('/mesas', require('./zonas/rutasMesaZonas'));
+Rutas.use('/promociones', require('./productos/rutaPromociones'));
+Rutas.use('/reservaciones', require('./reservaciones/rutasReservaciones'));
+Rutas.use('/articulos', require('./recetas/rutasArticulos'));
+Rutas.use('/unidades', require('./recetas/rutasUnidadMedidas'));
+Rutas.use('/recetas', require('./recetas/rutasRecetas'));
+Rutas.use('/conversiones', require('./recetas/rutasConversiones'));
+Rutas.use('/inventarios', require('./inventarios/rutasInventarios'));
+Rutas.use('/inventariosArticulos', require('./inventarios/rutasInventariosArticulos'));
+Rutas.use('/inventariosUtensilios', require('./inventarios/rutasInventarioUtensilios'));
+Rutas.use('/utensilios', require('./utensilios/rutasUtensilios'));
+module.exports = Rutas; 
